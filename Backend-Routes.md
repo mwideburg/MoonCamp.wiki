@@ -1,8 +1,4 @@
-HTML
-***
-`GET / StaticPagesController#root`
-
-API EndPoints
+##API EndPoints
 ***
 ### Users
 `GET /api/users` - Sign In
@@ -31,3 +27,6 @@ API EndPoints
 `POST /api/spots/:spot_id/reviews` - create a review
 `PATCH /api/spots/:spot_id/reviews/:id` - Edit a review
 `DELETE /api/spots/:spot_id/reviews/:id` - Delete Review
+
+
+Reviews will be rendered on each spot, however, It would be nice to see individual parent reveiws with comments so we will have a GET for a show page.
