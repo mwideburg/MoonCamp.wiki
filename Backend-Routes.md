@@ -1,5 +1,9 @@
-##API EndPoints
-***
+## HTML
+
+`GET /StaticPagesController#root`
+
+## API EndPoints
+
 ### Users
 `GET /api/users` - Sign In
 `POST /api/user` - Sign Up
