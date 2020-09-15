@@ -14,16 +14,16 @@
 
 ### Bookings
 `GET /api/bookings/:id` - show page for individual users bookings
-`POST /api/bookings` - Host can create a spot
-`PATCH /api/bookings/:id` - Host can edit chirp
-`DELETE /api/bookings/:id` - Host can delete spot
+`POST /api/bookings` - Host can create a booking
+`PATCH /api/bookings/:id` - Host can edit booking
+`DELETE /api/bookings/:id` - Host can delete booking
 
 
 ### Spots
 `GET /api/spots` - Show all spots with search capability
 `GET /api/spots/:id` - show page for individual spots
 `POST /api/spots `- Host can create a spot
-`PATCH /api/spots/:id` - Host can edit chirp
+`PATCH /api/spots/:id` - Host can edit spot
 `DELETE /api/spots/:id` - Host can delete spot
 
 ### Reviews
