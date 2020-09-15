@@ -77,7 +77,6 @@
         username: "Kazzaak",
         reviews: [2, 6, 9],
         imgUrl: <image_url>
-        likedChirpIds: [1,3], 
       }
     },
   },
