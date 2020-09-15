@@ -1,7 +1,115 @@
 ```js
 
-{ // // }
-   ()
- [---] 
+{
+  entities: {
+    spots: {
+      1: {
+        id: 1,
+        title: "Sirens of Titan",
+        cover-image: <cover-image-url>
+        lodging: false,
+        images: <dir photos>
+        RV: true,
+        reviews: [4,20,8]
+        host_id: 11,
+        number_of_sites: 8,
+        number_of_guests_per_site: 3,
+        parking: true,,
+        location:{
+             long: 49.233303
+             lat: 63.0000291
+             city: New York City
+             state: New York
+             zip: 11206
+            }
+      },
+      2: {
+        id: 2,
+        title: "Europa Base",
+        cover-image: <cover-image-url>
+        images: <dir photos>
+        lodging: true,
+        reviews: [3,26,82]
+        RV: flase,
+        host_id: 11,
+        number_of_sites: 8,
+        number_of_guests_per_site: 3,
+        parking: true,
+        location:{
+             long: 29.233303
+             lat: 13.0000291
+             city: Harriman
+             state: New York
+             zip: 11306
+            }
+      3: {
+        id: 2,
+        title: "Breakfast of Jupiter",
+        cover-image: <cover-image-url>
+        images: <dir photos>
+        lodging: true,
+        reviews: [31,6,22]
+        RV: flase,
+        host_id: 11,
+        number_of_sites: 8,
+        number_of_guests_per_site: 3,
+        parking: true,
+        location:{
+             long: 49.233303
+             lat: 33.0000291
+             city: New Paltz
+             state: New York
+             zip: 11306
+            }
+      }
+    },
+    users: {
+      3: {
+        id: 3,
+        username: "captain_picard",
+        spots: [1, 3],
+        bookings: [2, 4, 17],
+        bookers: [1, 23],
+        image_url: <image path>        
+      },
+      107: {
+        id: 107,
+        username: "Kazzaak",
+        reviews: [2, 6, 9],
+        imgUrl: <image_url>
+        likedChirpIds: [1,3], 
+      }
+    },
+  },
+  reviews: {
+      11: {
+        id: 11,
+        user_id: 22,
+        spot_id: 21,
+        imgUrl: <image_upload?> 
+        title: "I got lost on Uranus"
+        body: "this place was out of this world",
+        parent_comment_id: null 
+      }
+      13: {
+        id: 13,
+        user_id: 2,
+        spot_id: 14,
+        imgUrl: <image_upload?> 
+        title: "Europa is my favorite moon now"
+        body: "who give cares about Jupiter, how about EUROPA!"
+        parent_comment_id: 10
+      }
+   }
+  ui: {
+    loading: <mapComponent>, true/false
+    modal: signin/signup/login
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    NewSpotForm: ["Please fill out required info for a new Host Spot"],
+  },
+  session: { currentUserId: 2 }
+}
 
 ```
