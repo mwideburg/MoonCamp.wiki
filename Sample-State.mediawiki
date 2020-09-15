@@ -99,7 +99,32 @@
         body: "who give cares about Jupiter, how about EUROPA!"
         parent_comment_id: 10
       }
-   }
+   },
+
+bookings {
+      31: {
+        id: 31,
+        user_id: 5,
+        host_id: 22
+        spot_id: 42,
+        <guests: [1,2,3],>??
+        number_of_guests: 3,
+        start-date: 2020.10.02
+        end-date: 2020.10.08
+      }
+
+     10: {
+        id: 10,
+        user_id: 2,
+        host_id: 3
+        spot_id: 4,
+        <guests: [22] >??
+        number_of_guests: 1,
+        start-date: 2020.10.02
+        end-date: 2020.10.08
+      }
+
+},
   ui: {
     loading: <mapComponent>, true/false
     modal: signin/signup/login
