@@ -6,8 +6,7 @@ SpaceCamp is a HipCamp clone that will allow users to book spots to camp, host p
 * Users can sign up, sign in, and log out.
 * Users can use demo account
 * Users will not be able to book with out loggin in
-* Users will have a choice to be a traveler or a host
-* Host will be able to create spots, and delete spots but users will no have the ability to create or delete spots
+* Users will have a ability to create, delete, and update spots, to become host of spots
 
 3. ## Seeding site with locations and spots (2 day, 9/22/20)
 * Location will be a group of moons, earths moon, europa, titan, and the ISS
