@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 | column name     | integer  | details                   |
 |-----------------|----------|---------------------------|
 | id              | integer  | not null, primary key     |
@@ -14,7 +14,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## Spots
+## spots
 | column name | integer  | details               |
 |-------------|----------|-----------------------|
 | id          | integer  | not null, primary key |
@@ -29,7 +29,7 @@
 * index on `host_id`
 * index on `longitude, latitude`
 
-## Bookings
+## bookings
 | column name | integer  | details               |
 |-------------|----------|-----------------------|
 | id          | integer  | not null, primary key |
@@ -42,7 +42,7 @@
 * index on `host_id, booker_id, spot_id`
 
 
-## Reviews
+## reviews
 | column name | integer  | details               |
 |-------------|----------|-----------------------|
 | id          | integer  | not null, primary key |
