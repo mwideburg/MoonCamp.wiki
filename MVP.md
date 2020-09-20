@@ -5,7 +5,7 @@ SpaceCamp is a HipCamp clone that will allow users to book spots to camp, host p
 2. ## Log in, demo log in, demo host log in. (2 days, 9/21/20)
 * Users can sign up, sign in, and log out.
 * Users can use demo account
-* Users will not be able to book with out loggin in
+* Users will not be able to book, or create spots with out log in
 * Users will have a ability to create, delete, and update spots, to become host of spots
 
 3. ## Seeding site with locations and spots (2 day, 9/22/20)
