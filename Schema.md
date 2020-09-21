@@ -54,6 +54,15 @@
 | created_at  | datetime | not null              |
 | updated_at  | datetime | not null              |
 
+## structures
+| column name | integer  | details               |
+|-------------|----------|-----------------------|
+| id          | integer  | not null, primary key |
+| type        | string   | not null              |
+| created_at  | datetime | not null              |
+| updated_at  | datetime | not null              |
+
+
 ## bookings
 | column name | integer  | details               |
 |-------------|----------|-----------------------|
@@ -77,7 +86,6 @@
 | id          | integer  | not null, primary key |
 | host_id     | integer  | not_null, indexed     |
 | spot_id     | integer  | not null, indexed     |
-| parent_id   | integer  |                       |
 | reviewer_id | integer  | not_null, indexed     |
 | created_at  | datetime | not null              |
 | updated_at  | datetime | not null              |
@@ -85,3 +93,4 @@
 * index on `spot_id, reviewer_id, parent_id`
 
 joins table for amenities/activities with spots?
+
