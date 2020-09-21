@@ -68,6 +68,8 @@
     users: {
       3: {
         id: 3,
+        firstname: Jean,
+        lastname: Picard,
         email: "captain_picard@space.com",
         hosted_spots: [1, 3],
         bookings: [2, 4, 17],
@@ -76,6 +78,8 @@
       },
       107: {
         id: 107,
+        firstname: Kazzaak,
+        lastname: Rutherford,
         email: "Kazzaak@vonneget.com",
         reviews: [2, 6, 9],
         imgUrl: <image_url>
@@ -112,13 +116,12 @@
 
    },
 
-   bookings {
+   bookings: {
       31: {
         id: 31,
         user_id: 5,
         host_id: 22
         spot_id: 42,
-        <guests: [1,2,3],>??
         number_of_guests: 3,
         start-date: 2020.10.02
         end-date: 2020.10.08
@@ -129,7 +132,6 @@
         user_id: 2,
         host_id: 3
         spot_id: 4,
-        <guests: [22] >??
         number_of_guests: 1,
         start-date: 2020.10.02
         end-date: 2020.10.08
@@ -138,7 +140,7 @@
    },
    ui: {
       loading: <mapComponent>, true/false
-      modal: signin/signup/login
+      modal: true/false
    },
    errors: {
       login: ["Incorrect username/password combination"],
