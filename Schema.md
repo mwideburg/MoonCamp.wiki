@@ -83,3 +83,5 @@
 | updated_at  | datetime | not null              |
 
 * index on `spot_id, reviewer_id, parent_id`
+
+joins table for amenities/activities with spots?
