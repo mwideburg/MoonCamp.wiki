@@ -12,6 +12,8 @@ SpaceCamp is a HipCamp clone that will allow users to book spots to camp, host p
 * Location will be a group of moons, earths moon, europa, titan, and the ISS
 * Locations will also have planets Earth and Jupiter
 * Spots will be 2 for earth, 1 for each of Jupiters moons
+* Spots will have amenities such as oxygen tanks, spacesuits, telescopes, rovers, space food, jet packs, gravity boots
+* Spots will have activities like star gazing, spaceship rides, golf, orbit tours, creator tours
 
 4. ## Booking (2 days 9/24/20)
 * Logged in users can book spots
