@@ -7,7 +7,7 @@
         id: 1,
         title: "Sirens of Titan",
         images: <dir photos>
-        structure: space base,
+        structure: space_base,
         amenities: [5, 1, 3],
         activities: [1,9,8],
         reviews: [4,20,8]
@@ -35,7 +35,7 @@
         images: <dir photos>
         amenities: [15, 2],
         activities: [9,5],
-        structure: [space tent]
+        structure: [space_tent]
         reviews: [3, 26, 82]
         host_id: 11,
         booked_dates: {
