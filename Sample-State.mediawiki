@@ -148,7 +148,7 @@
    },
    ui: {
       loading: <mapComponent>, true/false
-      modal: true/false
+      modal: "signup"
    },
    errors: {
       login: ["Incorrect username/password combination"],
